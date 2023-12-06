@@ -15,3 +15,4 @@
 ## Práca Do Budúceho Stretnutia
 - Naštudovať Laravel trochu podrobnejšie
 - Rozdelenie práce na novej implementácii
+- Treba dokresliť nový dátový model do starého
