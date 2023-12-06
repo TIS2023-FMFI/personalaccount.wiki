@@ -1,9 +1,17 @@
-Prítomní účastníci: Všetci Dátum: 6.12.2023
+# Zápis zo Stretnutia
 
-Spravená práca pred stretnutím: navrh GUI
+**Dátum:** 6.12.2023  
+**Prítomní Účastníci:** Všetci  
 
-To do na stretnutí: hodnotenie navrhu GUI
+## Spravená Práca Pred Stretnutím
+- Inštalácia Laravelu a jemné oboznámenie
+- Upráva dátového modelu (Adam)
 
-Práca do budúceho stretnutia: Spoznat Laravel
+## To Do na Stretnutí
+- **Kontrola Nového Dátového Modelu:** (Všetci)
+- **Prebranie Nových Miest Kódu:** (Všetci)
+- **Update UI:** (Samuel + Teodor)
 
-Práca na budúcom stretnutí: Plan implementacie
+## Práca Do Budúceho Stretnutia
+- Naštudovať Laravel trochu podrobnejšie
+- Rozdelenie práce na novej implementácii
